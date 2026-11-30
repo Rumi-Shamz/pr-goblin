@@ -2,7 +2,8 @@
 name: goblin-linear
 description: |
   Query and mutate Linear issues via the linear-graphql MCP server.
-  Use for state transitions, comments, PR linking, and issue lookup.
+  Use for state transitions, comments, PR linking, and issue lookup,
+  for every ticket operation when the ticket lives in Linear.
 ---
 
 # Linear
